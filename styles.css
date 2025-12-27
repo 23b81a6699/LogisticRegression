@@ -57,7 +57,7 @@ div[data-testid="metric-container"] [data-testid="stMetricValue"] {
     text-align: center;
     font-size: 24px;
     font-weight: 700;
-    color: #4c0519; /* Dark crimson for contrast */
+    color: #d02959; /* Dark crimson for contrast */
     margin-top: 15px;
     box-shadow: 0 0 35px rgba(251, 191, 36, 0.55);
     border: 1px solid rgba(255, 255, 255, 0.6);
